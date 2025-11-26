@@ -1,0 +1,82 @@
+.filter-sidebar {
+  width: 250px;
+  padding: 18px 16px;
+  background: #fff;
+  border-right: 1px solid #e6e6e6;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.filter-block {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.filter-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #282c3f;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #535766;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.filter-option input {
+  width: 15px;
+  height: 15px;
+}
+
+.slider-track {
+  height: 5px;
+  background: #d4d5d9;
+  border-radius: 3px;
+  margin: 12px 0;
+}
+
+.slider-thumb {
+  height: 18px;
+  width: 18px;
+  background: black;
+  color: #282c3f;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  color: #282c3f;
+}
+
+.clear-btn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d4d5d9;
+  border-radius: 999px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.clear-btn:hover {
+  background: #f7f7f7;
+  color: black;
+  border: 1px solid black;
+}

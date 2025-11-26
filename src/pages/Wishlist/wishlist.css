@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wishlist-page {
+  background: #f8f8f8;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  padding-bottom: 40px;
+}
+
+.wishlist-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin: 30px 0 20px;
+}
+
+.wishlist-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 0 60px;
+}
+
+.wishlist-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-img-wrapper {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+}
+
+.wishlist-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+
+.wishlist-card:hover img {
+  transform: scale(1.04);
+}
+
+.wishlist-info {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.wishlist-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.wishlist-info p {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+.wishlist-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.wishlist-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-btn {
+  background: black;
+  color: #fff;
+}
+
+.add-btn:hover {
+ background: white;
+  color: #111;
+  border: 1px solid black;
+}
+
+.remove-btn {
+  background: #f2f2f2;
+  color: #333;
+}
+
+.remove-btn:hover {
+  background: white;
+  color: #111;
+  border: 1px solid black;
+}
+
+.wishlist-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 15px;
+  color: #666;
+  font-size: 16px;
+}
+
+.wishlist-empty button {
+  margin-top: 10px;
+  background: black;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.wishlist-empty button:hover {
+  background: white;
+  color: #111;
+  border: 1px solid black;
+}
+
+.wishlist-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}

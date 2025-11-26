@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signup-pages {
+  display: flex;
+  flex-direction: column;
+  background: #f6f6f6;
+  height:100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.signup-box {
+  width: 500px;
+  background: #fff;
+  margin: 0px auto;
+  padding: 25px 35px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.name-fields {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.name-fields input {
+  flex: 1;
+}
+
+.signup-box input {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.signup-box input:focus {
+  border-color: black;
+}
+
+.address-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: black;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.form-message {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #444;
+  text-align: center;
+}
+
+.or-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+  width: 100%;
+  color: #999;
+  font-size: 13px;
+}
+
+.or-divider .line {
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.or-divider .or-text {
+  margin: 0 10px;
+  font-weight: 500;
+  color: #777;
+}
+
+.or-sign {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+.or-sign .or-btn {
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.or-sign .or-btn:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .signup-box {
+    width: 90%;
+    padding: 25px 20px;
+  }
+  .name-fields {
+    flex-direction: column;
+  }
+}
+
+
+
